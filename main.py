@@ -1,31 +1,24 @@
-#greeting = "Hello, world!"
-
-#print (greeting)
-
-#kirjutada programm, mis küsib kasutajalt nime ja tervitab teda nimepidi.
+#kirjutada programm, mis küsib kasutajalt nime ja tervitab teda nimepidi
 
 #Algus
+#küsi kasutajalt eesnimi
+#Salvesta väärtus muutujasse first_name
+#Väljastab tervituse: "Hello, <eesnimi>"
+#Lõpp
 
-#Küsi kasutajalt eesnimi
-
-#salvesta väärtus muutujasse first_name
-
-#väljastab tervituse: "Hello, <eesnimi>!"
-
-#lõpp
-
-#first_name = input("enter your first name:")
-
-#print("Hello, " + first_name + "!")
-
-#f-string
-
+#first_name = input("Enter your first name")
+#print ("Hello," + first_name + "!")
 #print(f"Hello, {first_name}!")
 
-#tehke nii, et programm küsiks kasutajalt mitte ainult eesnime vaid ka perekonnanime ning tervitaks teda nime ja perekonnanimega.
+#tehke nii, et programm ei küsiks kasutajalt mitte ainult eesnime, vaid ka perekonnanime ja tervitaks teda nime ja perekonnanimega.
 
-first_name = input("enter your first name:")
+#Algus
+#Küsi kasutajalt eesnimi
+#Küsi kasutajalt perekonnanimi
+#Salvesta väärtused muutujatesse first_name, last_name
+#Väljastab tervituse: "Hello, <eesnimi>, <perekonnanimi>"
+#Lõpp
 
-last_name = input("enter your last name:")
-
+first_name = input("Enter your first name")
+last_name = input("Enter your last name")
 print(f"Hello, {first_name} {last_name}!")
